@@ -1,0 +1,15 @@
+Age,Income,Student,Credit_Score,Buys_Laptop
+25,Low,No,Fair,No
+30,High,No,Excellent,Yes
+35,Medium,No,Fair,Yes
+40,High,Yes,Fair,Yes
+28,Low,Yes,Excellent,No
+50,Medium,No,Fair,Yes
+23,Low,Yes,Fair,No
+45,High,No,Excellent,Yes
+33,Medium,Yes,Excellent,Yes
+52,High,No,Fair,Yes
+26,Low,Yes,Fair,No
+48,Medium,No,Excellent,Yes
+29,Low,No,Fair,No
+38,High,Yes,Excellent,Yes
